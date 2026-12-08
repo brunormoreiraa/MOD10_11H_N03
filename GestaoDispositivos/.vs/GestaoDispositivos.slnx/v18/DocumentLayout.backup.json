@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|c:\\users\\fifap\\source\\repos\\gestaodispositivos\\gestaodispositivos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|solutionrelative:gestaodispositivos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|c:\\users\\fifap\\source\\repos\\gestaodispositivos\\gestaodispositivos\\dispositivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|solutionrelative:gestaodispositivos\\dispositivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|c:\\users\\fifap\\source\\repos\\gestaodispositivos\\gestaodispositivos\\ecra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|solutionrelative:gestaodispositivos\\ecra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|c:\\users\\fifap\\source\\repos\\gestaodispositivos\\gestaodispositivos\\lampada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F3DE68-A260-4DC9-A486-2A114F98D17D}|GestaoDispositivos\\GestaoDispositivos.csproj|solutionrelative:gestaodispositivos\\lampada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ecra.cs",
+              "DocumentMoniker": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Ecra.cs",
+              "RelativeDocumentMoniker": "GestaoDispositivos\\Ecra.cs",
+              "ToolTip": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Ecra.cs",
+              "RelativeToolTip": "GestaoDispositivos\\Ecra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:16:14.383Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lampada.cs",
+              "DocumentMoniker": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Lampada.cs",
+              "RelativeDocumentMoniker": "GestaoDispositivos\\Lampada.cs",
+              "ToolTip": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Lampada.cs",
+              "RelativeToolTip": "GestaoDispositivos\\Lampada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:16:22.109Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dispositivo.cs",
+              "DocumentMoniker": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Dispositivo.cs",
+              "RelativeDocumentMoniker": "GestaoDispositivos\\Dispositivo.cs",
+              "ToolTip": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Dispositivo.cs",
+              "RelativeToolTip": "GestaoDispositivos\\Dispositivo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:15:59.362Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Program.cs",
+              "RelativeDocumentMoniker": "GestaoDispositivos\\Program.cs",
+              "ToolTip": "C:\\Users\\fifap\\source\\repos\\GestaoDispositivos\\GestaoDispositivos\\Program.cs",
+              "RelativeToolTip": "GestaoDispositivos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:15:42.198Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

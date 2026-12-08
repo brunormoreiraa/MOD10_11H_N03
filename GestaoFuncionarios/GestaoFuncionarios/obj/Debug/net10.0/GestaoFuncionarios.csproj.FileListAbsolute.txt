@@ -1,0 +1,16 @@
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\bin\Debug\net10.0\GestaoFuncionarios.exe
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\bin\Debug\net10.0\GestaoFuncionarios.deps.json
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\bin\Debug\net10.0\GestaoFuncionarios.runtimeconfig.json
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\bin\Debug\net10.0\GestaoFuncionarios.runtimeconfig.dev.json
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\bin\Debug\net10.0\GestaoFuncionarios.dll
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\bin\Debug\net10.0\GestaoFuncionarios.pdb
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.AssemblyInfoInputs.cache
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.AssemblyInfo.cs
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.csproj.CoreCompileInputs.cache
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.dll
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\refint\GestaoFuncionarios.dll
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.pdb
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFuncionarios.genruntimeconfig.cache
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\ref\GestaoFuncionarios.dll
+C:\Users\fifap\source\repos\GestaoFuncionarios\GestaoFuncionarios\obj\Debug\net10.0\GestaoFu.31704D62.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.AssemblyInfoInputs.cache
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.AssemblyInfo.cs
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.csproj.CoreCompileInputs.cache
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\bin\Debug\net10.0\GestaoDispositivos.exe
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\bin\Debug\net10.0\GestaoDispositivos.deps.json
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\bin\Debug\net10.0\GestaoDispositivos.runtimeconfig.json
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\bin\Debug\net10.0\GestaoDispositivos.runtimeconfig.dev.json
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\bin\Debug\net10.0\GestaoDispositivos.dll
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\bin\Debug\net10.0\GestaoDispositivos.pdb
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.dll
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\refint\GestaoDispositivos.dll
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.pdb
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDispositivos.genruntimeconfig.cache
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\ref\GestaoDispositivos.dll
+C:\Users\fifap\source\repos\GestaoDispositivos\GestaoDispositivos\obj\Debug\net10.0\GestaoDi.0286DD3E.Up2Date
